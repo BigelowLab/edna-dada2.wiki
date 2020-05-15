@@ -1,0 +1,1 @@
+Scripts are designed to be called with a single argument, the path to a configuration file.  
