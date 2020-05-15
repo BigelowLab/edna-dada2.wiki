@@ -1,6 +1,6 @@
 Scripts are designed to be called with a single argument, the path to a configuration file.  The configuration file is a convenient way to organize and record input parameters to a process that can become part of the meta data for a reproducible project.
 
-A [configuration file](config/dada2_example.yml) is a text file that is specially formatted to be machine readable. While there are a variety of formats to chose among, we have chosen [yaml](https://learnxinyminutes.com/docs/yaml) as our preferred format.  
+A [configuration file](https://github.com/BigelowLab/edna-dada2/blob/master/config/dada2_example.yml) is a text file that is specially formatted to be machine readable. While there are a variety of formats to chose among, we have chosen [yaml](https://learnxinyminutes.com/docs/yaml) as our preferred format.  
 
 #### Required elements
 
