@@ -57,3 +57,18 @@ nano job_submission.sh
 ```
 ### Submitting the job
 `qsub job_submission.sh`
+
+### Comparing results
+If you use the default settings the first 10 line of `seqtab-nochim.csv` should be:
+|E_PS_4_S143_L001_R1_001_trimmed.fastq.gz|E_PW_4_S144_L001_R1_001_trimmed.fastq.gz|Euk572F-Countway-1_S63_L001_R1_001_trimmed.fastq.gz|
+|----------------------------------------|----------------------------------------|---------------------------------------------------|
+|6260                                    |13657                                   |0                                                  |
+|22                                      |61                                      |17026                                              |
+|5586                                    |10207                                   |0                                                  |
+|2368                                    |4175                                    |0                                                  |
+|2205                                    |3090                                    |4                                                  |
+|2343                                    |2941                                    |0                                                  |
+|2328                                    |2901                                    |0                                                  |
+|1194                                    |2846                                    |0                                                  |
+|1694                                    |1984                                    |48                                                 |
+|1282                                    |1831                                    |243                                                |
