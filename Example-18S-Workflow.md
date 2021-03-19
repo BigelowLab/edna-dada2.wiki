@@ -56,6 +56,7 @@ nano dada18S.yaml
 ### Editing the job submission file
 ```
 nano job_submission.sh
+#edit #PBS -M to add you email username
 #edit data_path=/full/path/to/dada_project
 ```
 ### Submitting the job
