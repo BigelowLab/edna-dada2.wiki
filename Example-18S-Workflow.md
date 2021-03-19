@@ -11,7 +11,7 @@ dada_project
 ├── dada.R                  # the edna-dada2 workflow RScript
 └── dada.yaml               # the edna-dada2 workflow yaml configuration file
 ```
-If you need to create this structure, navigate to where you would like to work on Charlie and type:
+If you need to create this structure, navigate to where you would like to work on Charlie (typically your home directory or a directory under your name in a shared space) and type:
 ```
 mkdir dada_project
 cd dada_project
