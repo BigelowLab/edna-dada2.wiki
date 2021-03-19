@@ -41,7 +41,7 @@ cutadapt -a ^CYGCGGTAATTCCAGCTC...CRAAGAYGATYAGATACCRT -A ^AYGGTATCTRATCRTCTTYG.
 done
 ```
 ### Editing the configuration file
-You will need to edit several lines of the configuration file. Open the file using nano or another editor
+You will need to edit several lines of the [configuration file](https://github.com/BigelowLab/edna-dada2/wiki/Configuration-Files). Open the file using nano or another editor
 ```
 cd dada_project
 pwd #to get full path needed for next step
