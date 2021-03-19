@@ -1,18 +1,5 @@
 This workflow will take three 18S metabarcoding samples from adapter trimming, through the Bigelow edna-dada2 workflow to generate an ASV table, taxonomy assignment and a fasta of ASV sequences.
 
-### Removing Primers
-This loop will run cutadapt (accissible on Charlie with `module load dada2`) on all samples, assuming that you are in a directory with reads following <sampleid>_R1_001.fastq.gz, <sampleid>_R2_001.fastq.gz and have a text file names samples with a list of <sampleid>. See [here](https://astrobiomike.github.io/amplicon/dada2_workflow_ex#removing-primers) for further information.
-
-```
-for sample in $(cat samples)
-do
-
-echo "On sample: $sample"
-    
-cutadapt -a ^CYGCGGTAATTCCAGCTC...CRAAGAYGATYAGATACCRT -A ^AYGGTATCTRATCRTCTTYG...GAGCTGGAATTACCGCRG -m 150 -M 550 --discard-untrimmed -o ${sample}_R1_001_trimmed.fastq.gz -p ${sample}_R2_001_trimmed.fastq.gz ${sample}_R1_001.fastq.gz ${sample}_R2_001.fastq.gz >> Env_samples_trimming_stats.txt 2>&1
-
-done
-```
 ### Setting up your directory
 The workflow described here assumes you use the following directory structure:
 ```
@@ -27,9 +14,28 @@ If you need to create this structure, navigate to where you would like to work o
 ```
 mkdir dada_project
 cd dada_project
+mkdir raw_reads
 mkdir cutadapt
 mkdir process
 cp /mnt/storage/data/edna/dada/scripts/R/job_submission.sh
 cp /mnt/storage/data/edna/dada/scripts/R/dada18S.R
 cp /mnt/storage/data/edna/dada/scripts/R/dada18S.yaml
+```
+### Removing Primers
+This loop will run cutadapt (accessible on Charlie with `module load dada2`) on all samples, assuming that you are in a directory with reads following <sampleid>_R1_001.fastq.gz, <sampleid>_R2_001.fastq.gz and have a text file names samples with a list of <sampleid>. See [here](https://astrobiomike.github.io/amplicon/dada2_workflow_ex#removing-primers) for further information.
+
+```
+cp /mnt/storage/data/edna/dada/example/*.gz raw_reads/
+cp /mnt/storage/data/edna/dada/example/samples raw_reads/
+
+cd raw_reads
+module load dada2
+for sample in $(cat samples)
+do
+
+echo "On sample: $sample"
+    
+cutadapt -a ^CYGCGGTAATTCCAGCTC...CRAAGAYGATYAGATACCRT -A ^AYGGTATCTRATCRTCTTYG...GAGCTGGAATTACCGCRG -m 150 -M 550 --discard-untrimmed -o ${sample}_R1_001_trimmed.fastq.gz -p ${sample}_R2_001_trimmed.fastq.gz ${sample}_R1_001.fastq.gz ${sample}_R2_001.fastq.gz >> Env_samples_trimming_stats.txt 2>&1
+
+done
 ```
