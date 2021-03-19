@@ -63,7 +63,7 @@ nano job_submission.sh
 `qsub job_submission.sh`
 
 ### Comparing results
-Results and log will appear in the `process` directory. To look at results `cd process` and `head -11 seqtab-nochim.csv` 
+The job should finish in <15 minutes. Results and log will appear in the `process` directory. To look at results `cd process` and `head -11 seqtab-nochim.csv` 
 
 If you use the default settings the first 10 lines of `seqtab-nochim.csv` should be:
 
