@@ -65,7 +65,7 @@ nano job_submission.sh
 ### Comparing results
 The job should finish in <15 minutes. Results and log will appear in the `process` directory. To look at results `cd process` and `head -11 seqtab-nochim.csv` 
 
-If you use the default settings the first 10 lines of `seqtab-nochim.csv` should be:
+If you used the default settings the first 10 lines of `seqtab-nochim.csv` should be:
 
 |E_PS_4_S143_L001_R1_001_trimmed.fastq.gz|E_PW_4_S144_L001_R1_001_trimmed.fastq.gz|Euk572F-Countway-1_S63_L001_R1_001_trimmed.fastq.gz|
 |----------------------------------------|----------------------------------------|---------------------------------------------------|
