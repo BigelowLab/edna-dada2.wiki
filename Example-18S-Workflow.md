@@ -4,11 +4,12 @@ This workflow will take three 18S metabarcoding samples from adapter trimming, t
 The workflow described here assumes you use the following directory structure:
 ```
 dada_project
+├── raw_reads               # directory with raw reads
 ├── cutadapt                # directory with trimmed reads ready for analysis
 ├── process                 # output directory (created by dada.R if it doesn't exist)
 ├── job_submission.sh       # script to submit workflow to Charlie's job scheduler      
 ├── dada.R                  # the edna-dada2 workflow RScript
-└── dada.yaml              # the edna-dada2 workflow yaml configuration file
+└── dada.yaml               # the edna-dada2 workflow yaml configuration file
 ```
 If you need to create this structure, navigate to where you would like to work on Charlie and type:
 ```
@@ -38,4 +39,14 @@ echo "On sample: $sample"
 cutadapt -a ^CYGCGGTAATTCCAGCTC...CRAAGAYGATYAGATACCRT -A ^AYGGTATCTRATCRTCTTYG...GAGCTGGAATTACCGCRG -m 150 -M 550 --discard-untrimmed -o ${sample}_R1_001_trimmed.fastq.gz -p ${sample}_R2_001_trimmed.fastq.gz ${sample}_R1_001.fastq.gz ${sample}_R2_001.fastq.gz >> Env_samples_trimming_stats.txt 2>&1
 
 done
+```
+### Editing the configuration file
+You will need to edit several lines of the configuration file. Open the file using nano or another editor
+```
+cd dada_project
+pwd #to get full path needed for next step
+nano dada18S.yaml
+#edit data_path: /full/path/to/dada_project 
+#edit email:
+#edit refFasta: #optional (default is PR2) 
 ```
