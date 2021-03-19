@@ -1,4 +1,4 @@
-This workflow will take three 18S metabarcoding samples from adapter trimming, through the Bigelow edna-dada2 workflow to generate an ASV table, taxonomy assignment and a fasta of ASV sequences.
+This workflow will take three 18S metabarcoding samples from adapter trimming, through the Bigelow edna-dada2 workflow to generate an ASV table, taxonomy assignment and a fasta of ASV sequences. The workflow assumes you have a user account on Charlie and are familiar with basic command line operations. If you need assistance please blah.
 
 ### Setting up your directory
 The workflow described here assumes you use the following directory structure:
@@ -18,9 +18,9 @@ cd dada_project
 mkdir raw_reads
 mkdir cutadapt
 mkdir process
-cp /mnt/storage/data/edna/dada/scripts/R/job_submission.sh
-cp /mnt/storage/data/edna/dada/scripts/R/dada18S.R
-cp /mnt/storage/data/edna/dada/scripts/R/dada18S.yaml
+cp /mnt/storage/data/edna/dada/scripts/R/job_submission.sh .
+cp /mnt/storage/data/edna/dada/scripts/R/dada18S.R .
+cp /mnt/storage/data/edna/dada/scripts/R/dada18S.yaml .
 ```
 ### Removing Primers
 This loop will run cutadapt (accessible on Charlie with `module load dada2`) on all samples, assuming that you are in a directory with reads following <sampleid>_R1_001.fastq.gz, <sampleid>_R2_001.fastq.gz and have a text file names samples with a list of <sampleid>. See [here](https://astrobiomike.github.io/amplicon/dada2_workflow_ex#removing-primers) for further information.
@@ -50,3 +50,10 @@ nano dada18S.yaml
 #edit email:
 #edit refFasta: #optional (default is PR2) 
 ```
+### Editing the job submission file
+```
+nano job_submission.sh
+#edit data_path=/full/path/to/dada_project
+```
+### Submitting the job
+`qsub job_submission.sh`
