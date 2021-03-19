@@ -1,0 +1,1 @@
+This workflow will take three 18S metabarcoding samples from adapter trimming, through the Bigelow edna-dada2 workflow to generate an ASV table, taxonomy assignment and a fasta of ASV sequences.
