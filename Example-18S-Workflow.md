@@ -48,7 +48,7 @@ You will need to edit several lines of the [configuration file](https://github.c
 ```
 cd dada_project
 pwd #to get full path needed for next step
-nano dada18S.yaml
+nano dada2_18S.yaml
 #edit data_path: /full/path/to/dada_project 
 #edit email:
 #edit refFasta: #optional (default is PR2) 
