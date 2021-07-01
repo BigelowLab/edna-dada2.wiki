@@ -19,15 +19,15 @@ mkdir raw_reads
 mkdir cutadapt
 mkdir process
 cp /mnt/storage/data/edna/packages/edna-dada2/job_submission.sh .
-cp /mnt/storage/data/edna/packages/edna-dada2/dada18S.R .
-cp /mnt/storage/data/edna/packages/edna-dada2/dada18S.yaml .
+cp /mnt/storage/data/edna/packages/edna-dada2/dada2_18S.R .
+cp /mnt/storage/data/edna/packages/edna-dada2/dada2_18S.yaml .
 ```
 ### Removing Primers
 This loop will run cutadapt (accessible on Charlie with `module load dada2`) on all samples, assuming that you are in a directory with reads following [sampleid]_R1_001.fastq.gz, [sampleid]_R2_001.fastq.gz and have a text file named samples with a list of [sampleid]. See [here](https://astrobiomike.github.io/amplicon/dada2_workflow_ex#removing-primers) for further information.
 
 ```
 cp /mnt/storage/data/edna/dada/example/*.gz raw_reads/
-cp /mnt/storage/data/edna/dada/example/samples raw_reads/
+cp /mnt/storage/data/edna/dada/example/samples.txt raw_reads/
 
 cd raw_reads
 module load dada2
