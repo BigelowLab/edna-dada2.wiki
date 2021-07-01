@@ -31,7 +31,7 @@ cp /mnt/storage/data/edna/dada/example/samples.txt raw_reads/
 
 cd raw_reads
 module load dada2
-for sample in $(cat samples)
+for sample in $(cat samples.txt)
 do
 
 echo "On sample: $sample"
