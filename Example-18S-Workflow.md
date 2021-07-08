@@ -1,7 +1,7 @@
-This workflow will take three 18S metabarcoding samples from adapter trimming, through the Bigelow edna-dada2 workflow to generate an ASV table, taxonomy assignment and a fasta of ASV sequences. The workflow assumes you have a user account on Charlie and are familiar with basic command line operations. If you need assistance please blah.
+This workflow will take three 18S metabarcoding samples in the format that we receive from the sequencing facility through adapter trimming and the Bigelow edna-dada2 workflow to generate an ASV table, taxonomic assignment table, and a fasta file of ASV sequences. The workflow assumes you have a user account on Charlie and are familiar with basic command line operations. If you need assistance please use the Issues tracker to post questions or bugs.
 
 ### Setting up your directory
-The workflow described here assumes you use the following directory structure:
+The workflow described below assumes you use the following directory structure:
 ```
 dada_project
 ├── raw_reads               # directory with raw reads
