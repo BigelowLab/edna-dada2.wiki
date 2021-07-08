@@ -76,7 +76,18 @@ head -11 seqtab-nochim.csv
 ``` 
 
 If you used the default settings the first 10 lines of `seqtab-nochim.csv` should be:
-
+**ASV,E-EnvStd-01\_S186\_L001\_R1\_001\_trimmed.fastq.gz,E-EvStd\_S358\_L001\_R1\_001\_trimmed.fastq.gz,E-HAB179\_S370\_L001\_R1\_001\_trimmed.fastq.gz**
+:-----:
+ASV\_001,0,33,24853
+ASV\_002,7294,4253,0
+ASV\_003,4536,4318,0
+ASV\_004,2595,980,0
+ASV\_005,213,119,2231
+ASV\_006,1328,675,0
+ASV\_007,690,515,790
+ASV\_008,724,1167,0
+ASV\_009,905,857,0
+ASV\_010,1071,684,0
 ### Downloading and visualizing results
 Files can be moved between your computer and Charlie using sftp. Open a new tab in terminal and type:
 ```
