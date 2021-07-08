@@ -42,7 +42,7 @@ cutadapt -a ^CYGCGGTAATTCCAGCTC...CRAAGAYGATYAGATACCRT -A ^AYGGTATCTRATCRTCTTYG.
 
 done
 
-#move the trimmed files to the cutadapt directory
+#move the trimmed files to the cutadapt directory for use in the dada2 workflow
 mv *trimmed*.gz ../cutadapt
 ```
 ### Editing the configuration file
