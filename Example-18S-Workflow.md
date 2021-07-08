@@ -68,7 +68,20 @@ nano job_submission.sh
 ### Submitting the job
 `qsub job_submission.sh`
 
-### Comparing results
-The job should finish in <15 minutes. Results and log will appear in the `process` directory. To look at results `cd process` and `head -11 seqtab-nochim.csv` 
+### Viewing results
+The job should finish in <15 minutes. Results and log will appear in the `process` directory. To look at results 
+```
+cd process
+head -11 seqtab-nochim.csv
+``` 
 
 If you used the default settings the first 10 lines of `seqtab-nochim.csv` should be:
+
+### Downloading and visualizing results
+Files can be moved between your computer and Charlie using sftp. Open a new tab in terminal and type:
+```
+pwd #copy the path to the process directory
+sftp user@cfe.bigelow.org
+get /full/path/to/dada_project/process/seqtab-nochim.csv #replace the path with your own
+get /full/path/to/dada_project/process/ASV_sequences.fasta
+get /full/path/to/dada_project/process/ASV_taxa.csv
