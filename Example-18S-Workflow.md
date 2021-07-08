@@ -85,3 +85,5 @@ sftp user@cfe.bigelow.org
 get /full/path/to/dada_project/process/seqtab-nochim.csv #replace the path with your own
 get /full/path/to/dada_project/process/ASV_sequences.fasta
 get /full/path/to/dada_project/process/ASV_taxa.csv
+
+Create a directory called dada_project_local on your computer and move the files into the directory (sftp will download to user directory unless you specify a path). Download the visualization_script.R from GitHub and open in RStudio. Follow the script in RStudio to create barplots and explore the dataset.
