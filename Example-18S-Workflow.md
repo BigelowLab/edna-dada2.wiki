@@ -31,6 +31,7 @@ cp /mnt/storage/data/edna/dada/example/samples.txt raw_reads/
 
 cd raw_reads
 module load dada2
+#copy the following block staring at for and ending at done, paste, and type enter/return
 for sample in $(cat samples.txt)
 do
 
