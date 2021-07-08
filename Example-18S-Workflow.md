@@ -50,8 +50,11 @@ You will need to edit several lines of the [configuration file](https://github.c
 ```
 #navigate back to the dada_project folder (if you are in raw_reads the following command should work):
 cd ..
-pwd #get full path needed for next step
+
+pwd #copy the full path that this command returns for the next step
+
 nano dada2_18S.yaml
+
 #edit data_path: /full/path/to/dada_project 
 #edit email:
 #edit refFasta: #optional (default is PR2) 
