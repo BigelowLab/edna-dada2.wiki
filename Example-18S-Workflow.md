@@ -48,8 +48,9 @@ mv *trimmed*.gz ../cutadapt
 ### Editing the configuration file
 You will need to edit several lines of the [configuration file](https://github.com/BigelowLab/edna-dada2/wiki/Configuration-Files). Open the file using nano or another editor
 ```
-cd dada_project
-pwd #to get full path needed for next step
+#navigate back to the dada_project folder (if you are in raw_reads the following command should work):
+cd ..
+pwd #get full path needed for next step
 nano dada2_18S.yaml
 #edit data_path: /full/path/to/dada_project 
 #edit email:
