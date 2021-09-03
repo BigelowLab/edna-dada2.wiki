@@ -68,11 +68,14 @@ nano job_submission.sh
 ### Submitting the job
 `qsub job_submission.sh`
 
-###Check the status of the job
-`qstat`
+### Check the status of the job
+
+Type `qstat`
 
 You should see your username listed next to your job. If there are many jobs you can use the following to only look at your jobs. Replace username below with your username.
+
 `qstat|grep username`
+
 ### Viewing results
 The job should finish in <15 minutes. Results and log will appear in the `process` directory. To look at results 
 ```
