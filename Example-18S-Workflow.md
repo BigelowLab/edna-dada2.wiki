@@ -68,6 +68,11 @@ nano job_submission.sh
 ### Submitting the job
 `qsub job_submission.sh`
 
+###Check the status of the job
+`qstat`
+
+You should see your username listed next to your job. If there are many jobs you can use the following to only look at your jobs. Replace username below with your username.
+`qstat|grep username`
 ### Viewing results
 The job should finish in <15 minutes. Results and log will appear in the `process` directory. To look at results 
 ```
@@ -76,18 +81,19 @@ head -11 seqtab-nochim.csv
 ``` 
 
 If you used the default settings the first 10 lines of `seqtab-nochim.csv` should be:
-**ASV**|**E-EnvStd-01\_S186\_L001\_R1\_001\_trimmed.fastq.gz**|**E-EvStd\_S358\_L001\_R1\_001\_trimmed.fastq.gz**|**E-HAB179\_S370\_L001\_R1\_001\_trimmed.fastq.gz**
+
+**ASV**|**E-EnvStd-01_S186_L001_R1_001_trimmed.fastq.gz**|**E-EvStd_S358_L001_R1_001_trimmed.fastq.gz**|**E-HAB179_S370_L001_R1_001_trimmed.fastq.gz**
 :-----:|:-----:|:-----:|:-----:
-ASV\_001|0|33|24853
-ASV\_002|7294|4253|0
-ASV\_003|4536|4318|0
-ASV\_004|2595|980|0
-ASV\_005|213|119|2231
-ASV\_006|1328|675|0
-ASV\_007|690|515|790
-ASV\_008|724|1167|0
-ASV\_009|905|857|0
-ASV\_010|1071|684|0
+ASV_001|0|33|24853
+ASV_002|7294|4253|0
+ASV_003|4536|4318|0
+ASV_004|2595|980|0
+ASV_005|213|119|2231
+ASV_006|1328|675|0
+ASV_007|690|515|790
+ASV_008|724|1167|0
+ASV_009|905|857|0
+
 ### Downloading and visualizing results
 Files can be moved between your computer and Charlie using sftp. Open a new tab in terminal and type:
 ```
