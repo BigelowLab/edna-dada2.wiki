@@ -74,7 +74,7 @@ Type `qstat`
 
 You should see your username listed next to your job. If there are many jobs you can use the following to only look at your jobs. Replace username below with your username.
 
-`qstat|grep username`
+`qstat -u username`
 
 ### Viewing results
 The job should finish in <15 minutes. Results and log will appear in the `process` directory. To look at results 
