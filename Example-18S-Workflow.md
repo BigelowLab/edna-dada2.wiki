@@ -80,7 +80,7 @@ You should see your username listed next to your job. If there are many jobs you
 The job should finish in <15 minutes. Results and log will appear in the `process` directory. To look at results 
 ```
 cd process
-head -11 seqtab-nochim.csv
+head -10 seqtab-nochim.csv
 ``` 
 
 If you used the default settings the first 10 lines of `seqtab-nochim.csv` should be:
