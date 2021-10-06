@@ -72,6 +72,14 @@ nano asv_18S_postprocess.yaml
 #edit truncLen: to point to the truncLen.csv file in your dada_3step/process directory
 #edit refFasta: to point to the taxonomic database of your choice
 ```
+### Editing the job submission file
+```
+nano job_submission.sh
+#make sure the postprocess script is not commented out and that the preprocess script is commented out
+```
+### Submitting the job
+`qsub job_submission.sh`
+
 ### Viewing postprocess results
 The job should finish in <10 minutes. Results and log will appear in the `process` directory. To look at results 
 
