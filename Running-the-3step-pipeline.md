@@ -24,3 +24,64 @@ cp /mnt/storage/data/edna/packages/edna-dada2/3step/asv_18S_preprocess.yaml .
 cp /mnt/storage/data/edna/packages/edna-dada2/3step/asv_18S_postprocess.R .
 cp /mnt/storage/data/edna/packages/edna-dada2/3step/asv_18S_postprocess.yaml .
 ```
+### Editing the configuration file
+You will need to edit several lines of the [configuration file](https://github.com/BigelowLab/edna-dada2/wiki/Configuration-Files). Open the file using nano or another editor
+```
+pwd #copy the full path that this command returns for the next step
+
+nano asv_18S_preprocess.yaml
+
+#edit data_path: /full/path/to/dada_3step 
+#edit email:
+#edit the primer: fields to be sure your primer sequences are listed
+#edit refFasta: #optional (default is PR2) 
+```
+### Editing the job submission file
+```
+nano job_submission.sh
+#edit #PBS -M to add you email username
+#edit data_path=/full/path/to/dada_project
+#make sure the preprocess script is not commented out and that the postprocess script is commented out
+```
+### Submitting the job
+`qsub job_submission.sh`
+
+### Check the status of the job
+
+Type `qstat`
+
+You should see your username listed next to your job. If there are many jobs you can use the following to only look at your jobs. Replace username below with your username.
+
+`qstat -u username`
+
+### Viewing results
+The job should finish in <15 minutes. Results and log will appear in the `process` directory. To look at results 
+```
+cd process
+head -10 seqtab-nochim.csv
+``` 
+
+If you used the default settings the first 10 lines of `seqtab-nochim.csv` should be:
+
+**ASV**|**E-EnvStd-01_S186_L001_R1_001_trimmed.fastq.gz**|**E-EvStd_S358_L001_R1_001_trimmed.fastq.gz**|**E-HAB179_S370_L001_R1_001_trimmed.fastq.gz**
+:-----:|:-----:|:-----:|:-----:
+ASV_001|0|33|24853
+ASV_002|7294|4253|0
+ASV_003|4536|4318|0
+ASV_004|2595|980|0
+ASV_005|213|119|2231
+ASV_006|1328|675|0
+ASV_007|690|515|790
+ASV_008|724|1167|0
+ASV_009|905|857|0
+
+### Downloading and visualizing results
+Files can be moved between your computer and Charlie using sftp. Open a new tab in terminal and type:
+```
+pwd #copy the path to the process directory
+sftp user@cfe.bigelow.org
+get /full/path/to/dada_project/process/seqtab-nochim.csv #replace the path with your own
+get /full/path/to/dada_project/process/ASV_sequences.fasta
+get /full/path/to/dada_project/process/ASV_taxa.csv
+```
+Create a directory called dada_project_local on your computer and move the files into the directory (sftp will download to user directory unless you specify a path). Download the info.csv file and visualization_script.R from GitHub and place them in the dada_project_local directory. Open in visualization_script.R RStudio. Follow the script in RStudio to create barplots and explore the dataset.
