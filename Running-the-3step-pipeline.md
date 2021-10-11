@@ -1,7 +1,7 @@
 This workflow will take three 18S metabarcoding samples in the format that we receive from the sequencing facility through adapter trimming and the Bigelow edna-dada2 workflow to generate an ASV table, taxonomic assignment table, and a fasta file of ASV sequences. The workflow assumes you have a user account on Charlie and are familiar with basic command line operations. If you need assistance please use the Issues tracker to post questions or bugs.
 
 ### Installing or upgrading packages
-This pipeline is under development and as such important updates will be made on a regular basis. When running this for the first time or after a hiatus it is necessary to update the packages before running the pipepeline. This can be done with the following command on Charlie (note this can take several minutes to finish).
+This pipeline is under development and as such, important updates will be made on a regular basis. When running this for the first time or after a hiatus it is necessary to update the packages before running the pipepeline. This can be done with the following command on Charlie (note this can take several minutes to finish).
 
 ```
 module load dada2
