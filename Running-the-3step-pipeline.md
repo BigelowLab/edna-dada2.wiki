@@ -114,4 +114,4 @@ get /full/path/to/dada_3step/process/seqtab-nochim.csv #replace the path with yo
 get /full/path/to/dada_3step/process/ASV_sequences.fasta
 get /full/path/to/dada_3step/process/ASV_taxa.csv
 ```
-Create a directory called dada_3stept_local on your computer and move the files into the directory (sftp will download to user directory unless you specify a path). Download the info.csv file and visualization_script.R from GitHub and place them in the dada_3step_local directory. Open in visualization_script.R RStudio. Follow the script in RStudio to create barplots and explore the dataset.
+Create a directory called dada_3step_local on your computer and move the files into the directory (sftp will download to user directory unless you specify a path). Download the info.csv file and visualization_script.R from GitHub and place them in the dada_3step_local directory. Open in visualization_script.R RStudio. Follow the script in RStudio to create barplots and explore the dataset.
