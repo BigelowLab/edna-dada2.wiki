@@ -6,6 +6,7 @@ This pipeline is under development and as such, important updates will be made o
 ```
 module load dada2
 Rscript /mnt/storage/data/edna/packages/edna_user_installer.R charlier auntie dadautils
+module purge
 ```
 
 ### Setting up your directory
