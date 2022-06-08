@@ -1,9 +1,11 @@
-This workflow will take three 18S metabarcoding samples in the format that we receive from the sequencing facility through adapter trimming and the Bigelow edna-dada2 workflow to generate an ASV table, taxonomic assignment table, and a fasta file of ASV sequences. The workflow assumes you have a user account on Charlie and are familiar with basic command line operations. If you need assistance please use the Issues tracker to post questions or bugs.
+This workflow will take three 18S metabarcoding samples in the format that we receive from the sequencing facility through adapter trimming and the Bigelow edna-dada2 workflow to generate an ASV table, taxonomic assignment table, and a fasta file of ASV sequences. The workflow assumes you have a user account on Charlie and access to the Bigelow Github. You will need some familiarity with command line interface and bash, for a good introduction see [Mike Lee's amazing site](https://astrobiomike.github.io/unix/). If this is your first time working with metabarcoding data I encourage you to go through the [tutorial from last Fall's workshop](https://maine-edna.github.io/Tutorial/) before diving into HPCC analyses. If you need assistance please use the [issue tracker](https://github.com/BigelowLab/edna-dada2/issues) to post questions or bugs.
 
 ### Installing or upgrading packages
 This pipeline is under development and as such, important updates will be made on a regular basis. When running this for the first time or after a hiatus it is necessary to update the packages before running the pipeline. This can be done with the following command on Charlie (note: this can take several minutes to finish).
 
 ```
+ssh username@cfe.bigelow.org #replace username with your username
+#enter your password
 module load dada2
 Rscript /mnt/storage/data/edna/packages/edna_user_installer.R charlier auntie dadautils
 module purge
