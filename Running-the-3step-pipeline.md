@@ -72,9 +72,9 @@ The job should finish in <10 minutes. Results and log will appear in the `proces
 cd process
 less filter_and_trim.csv #check filtering results
 #download and view quality_profiles.pdf (use sftp, see below for example)
-
-A key consideration when working with your own data and using the auto trimming feature is to check the overlap values in overlap.csv. This table uses the expected amplicon size you entered in the configuration file and calculates if you trimmed off too many bases to merge paired reads downstream. If values in the overlap column (the fifth column) are negative you will be unable to merge pairs and the postprocessing step will return no reads. If you see negative values take a closer look at your quality profiles and try adjusting your trimming parameters.
 ``` 
+A key consideration when working with your own data and using the auto trimming feature is to check the overlap values in overlap.csv. This table uses the expected amplicon size you entered in the configuration file and calculates if you trimmed off too many bases to merge paired reads downstream. If values in the overlap column (the fifth column) are negative you will be unable to merge pairs and the postprocessing step will return no reads. If you see negative values take a closer look at your quality profiles and try adjusting your trimming parameters.
+
 ### Running postprocess
 If you are happy with the results so far you are ready to run the final postprocess step.
 ```
