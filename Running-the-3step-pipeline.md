@@ -53,7 +53,7 @@ nano asv_18S_preprocess.yaml
 ### Editing the job submission file
 ```
 nano job_submission.sh
-#edit #PBS -M to add you email username
+#edit #PBS -M to add your email username
 #edit data_path=/full/path/to/dada_3step
 #make sure the preprocess script is not commented out and that the postprocess script is commented out
 ```
@@ -64,7 +64,7 @@ nano job_submission.sh
 
 Type `qstat`
 
-You should see your username listed next to your job. If there are many jobs you can use the following to only look at your jobs. Replace username below with your username.
+You should see your username listed next to your job. If there are many jobs you can use the following to only look at your jobs. Replace username below with your username. The job will have an R in the S (status) column if it is running as expected or an E if there are errors. If you get an error check the files that end in run_dada2_pipeline.e[jobid]
 
 `qstat -u username`
 
