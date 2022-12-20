@@ -49,7 +49,6 @@ nano asv_18S_preprocess.yaml
 #edit data_path: /full/path/to/dada_3step 
 #edit email:
 #edit the primer: fields to be sure your primer sequences are listed
-#edit refFasta: #optional (default is PR2) 
 ```
 ### Editing the job submission file
 ```
