@@ -49,6 +49,8 @@ nano asv_18S_preprocess.yaml
 #edit data_path: /full/path/to/dada_3step 
 #edit email:
 #edit the primer: fields to be sure your primer sequences are listed
+
+A note for MiFish and other short amplicons: when amplicons are shorter than 200bp read quality stays very high throughout amplicon and can impact the automatic threshold process to calculate truncLen. If you are having problems with few reads passing the filter step try modifying quantile_min to 0.8 or lower, you may have to select a few sets of reads and tune this parameter. As more folks encounter this issue I will update with better advice.  
 ```
 ### Editing the job submission file
 ```
