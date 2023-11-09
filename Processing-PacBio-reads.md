@@ -87,6 +87,7 @@ If you are happy with the results so far you are ready to run the final postproc
 ```
 cd .. #get back to dada_pacbio
 nano pacbio_postprocess.yaml
+#edit data_path: to point to the dada_pacbio directory 
 #edit input_path: to point to the filtN directory in your dada_pacbio/process directory
 #edit output_path: to point to the dada_pacbio/process directory
 #edit truncLen: to point to the truncLen.csv file in your dada_pacbio/process directory
