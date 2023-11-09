@@ -102,7 +102,7 @@ nano job_submission.sh
 `qsub job_submission.sh`
 
 ### Viewing postprocess results
-The job should finish in <10 minutes. Results and log will appear in the `process` directory. To look at results 
+The job should finish in <10 minutes. Results and log will appear in the `process` directory.
 
 If you used the default settings the first 10 lines of `seqtab-nochim.csv` (head -10 seqtab-nochim.csv) should be:
 
