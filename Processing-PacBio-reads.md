@@ -106,17 +106,18 @@ The job should finish in <10 minutes. Results and log will appear in the `proces
 
 If you used the default settings the first 10 lines of `seqtab-nochim.csv` (head -10 seqtab-nochim.csv) should be:
 
-**ASV**|**E-EnvStd-01_S186_L001_R1_001.fastq.gz**|**E-EvStd_S358_L001_R1_001.fastq.gz**|**E-HAB179_S370_L001_R1_001.fastq.gz**
-:-----:|:-----:|:-----:|:-----:
-ASV_001|25|0|23173
-ASV_002|7123|4064|0
-ASV_003|4395|4117|0
-ASV_004|2442|896|0
-ASV_005|204|112|2020
-ASV_006|1266|632|0
-ASV_007|657|472|729
-ASV_008|693|1076|0
-ASV_009|888|823|0
+|ASV   |18S_green_algae_1.hifi_reads.fastq.gz|18S_green_algae_2.hifi_reads.fastq.gz|
+|------|-------------------------------------|-------------------------------------|
+|ASV_01|19228                                |26                                   |
+|ASV_02|2117                                 |3365                                 |
+|ASV_03|0                                    |2594                                 |
+|ASV_04|700                                  |1742                                 |
+|ASV_05|1531                                 |0                                    |
+|ASV_06|983                                  |0                                    |
+|ASV_07|256                                  |623                                  |
+|ASV_08|842                                  |0                                    |
+|ASV_09|723                                  |0                                    |
+
 
 ### Downloading and visualizing results
 Files can be moved between your computer and Charlie using sftp. Open a new tab in terminal and type:
