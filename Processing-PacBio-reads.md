@@ -49,6 +49,7 @@ nano pacbio_preprocess.yaml
 #edit data_path: /full/path/to/dada_pacbio 
 #edit email:
 #edit the primer: fields to be sure your primer sequences are listed
+#edit the minLen and maxLen to match your amplicon size
 
  
 ```
