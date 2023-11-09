@@ -37,7 +37,7 @@ cp /mnt/storage/data/edna/packages/edna-dada2/3step/pacbio_preprocess.R .
 cp /mnt/storage/data/edna/packages/edna-dada2/3step/pacbio_preprocess.yaml .
 cp /mnt/storage/data/edna/packages/edna-dada2/3step/pacbio_postprocess.R .
 cp /mnt/storage/data/edna/packages/edna-dada2/3step/pacbio_postprocess.yaml .
-cp /mnt/storage/data/edna/dada/example/*.gz raw_reads/
+cp /mnt/storage/data/edna/dada/example/pacbio/*.gz raw_reads/
 ```
 ### Editing the configuration file
 You will need to edit several lines of the [configuration file](https://github.com/BigelowLab/edna-dada2/wiki/Configuration-Files). Open the file using nano or another editor
