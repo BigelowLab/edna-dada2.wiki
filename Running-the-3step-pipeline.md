@@ -126,3 +126,11 @@ get /full/path/to/dada_3step/process/ASV_sequences.fasta
 get /full/path/to/dada_3step/process/ASV_taxa.csv
 ```
 Create a directory called dada_3step_local on your computer and move the files into the directory (sftp will download to user directory unless you specify a path). Download the [info.csv](https://github.com/BigelowLab/edna-dada2/blob/main/info.csv) file and [visualization_script.R](https://github.com/BigelowLab/edna-dada2/blob/main/visualization_script.R) from [GitHub](https://github.com/BigelowLab/edna-dada2) and place them in the dada_3step_local directory. Open visualization_script.R in RStudio. Follow the script in RStudio to create barplots and explore the dataset.
+
+### Uploading your data
+At this point you are probably ready to move your own files to Charlie. You can do this using a server browser like [Cyberduck](https://cyberduck.io/), or with sftp. To use sftp open a new tab in terminal and type:
+```
+sftp user@cfe.bigelow.org
+put /full/path/to/reads/on/your/machine/*.gz /full/path/to/charlie/directory/where/you/want/reads
+```
+
