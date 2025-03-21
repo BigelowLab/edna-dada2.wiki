@@ -37,7 +37,7 @@ cp /mnt/storage/data/edna/packages/edna-dada2/3step/asv_18S_preprocess.R .
 cp /mnt/storage/data/edna/packages/edna-dada2/3step/asv_18S_preprocess.yaml .
 cp /mnt/storage/data/edna/packages/edna-dada2/3step/asv_18S_postprocess.R .
 cp /mnt/storage/data/edna/packages/edna-dada2/3step/asv_18S_postprocess.yaml .
-cp /mnt/storage/data/edna/dada/example/*.gz raw_reads/
+cp /mnt/storage/data/edna/dada/example/*.gz raw_reads/ #these are the example data - do not use or remember to delete before adding your own data
 ```
 ### Editing the configuration file
 You will need to edit several lines of the [configuration file](https://github.com/BigelowLab/edna-dada2/wiki/Configuration-Files). Open the file using nano or another editor
