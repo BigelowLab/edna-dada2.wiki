@@ -3,7 +3,7 @@ This workflow will take two PacBio full length 16S metabarcoding samples in the 
 ### Connecting to Charlie and installing or upgrading packages
 These instructions assume you have access to Charlie and are connected via the Bigelow network or VPN (most cases). For other connections [please see instructions here](https://charlie.bigelow.org/connect-and-transfer/ssh-passthrough).
 
-This pipeline is under development and as such, important updates will be made on a regular basis. When running this for the first time or after a hiatus it is necessary to update the packages before running the pipeline. This can be done with the following command on Charlie (note: this can take several minutes to finish).
+This pipeline is under development and as such, important updates will be made on a regular basis. When running this for the first time or after a hiatus it is necessary to update the packages before running the pipeline. This can be done with the following command on Charlie (note: this can take several minutes to finish). Note: this pipeline expects samples to be in gzip format, please ensure your fastq files are gzip compressed before starting.
 
 Open terminal (or [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/about), or Command Prompt)
 ```
